@@ -13,3 +13,17 @@ All the tabs of the header are connected to a sequence to be executed.
   * The morning check of receptions
   * Shippings in the afternoon 
 * screen : data display mode
+
+### Graphical Overview
+
+**Selection of screen : List of generics**
+
+![Generics List](http://opendas.org/projects/raw-attachment/wiki/OpendasGui/gui.png)
+
+Selection screen with parent \:
+
+![Generics List with parent](http://opendas.org/projects/raw-attachment/wiki/OpendasGui/ps.png)
+
+
+
+
