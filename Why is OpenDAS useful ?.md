@@ -35,14 +35,6 @@ Do you want people to indicate they will lack some products in the manufacturing
 OpenDAS is an universal interface between men, detection or measure systems, and business processes.
 OpenDAS can also be used as an interface between detection or measure systems and alert dashboards.
 
-### What do you have to do? ###
-
-1. Define your business procedures
-2. Implement procedures on OpenDAS
-3. Test procedures with 'static' and 'internal' data
-4. Create connectors (in/out) for each software you want OpenDAS to connect to
-5. Run your business in real-time
-
 **OpenDAS license**
 
 The OpenDAS license is a GPL v3 license.
