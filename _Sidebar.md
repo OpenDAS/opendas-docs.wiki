@@ -6,6 +6,8 @@
      * [OpenERP ...](https://github.com/ASPerience/opendas-docs/wiki/OpenERP-...)
 * Installation
  * Installation mode
+    * [Production](https://github.com/ASPerience/opendas-docs/wiki/Production)
+    * [Development](https://github.com/ASPerience/opendas-docs/wiki/Development)
  * Installation procedure for Linux
 * Using OpenDAS
  * Interface Type
