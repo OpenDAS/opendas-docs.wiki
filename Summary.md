@@ -5,5 +5,10 @@
      * [Talend or others ...](https://github.com/ASPerience/opendas-docs/wiki/Talend-or-others-...)
      * [OpenERP ...](https://github.com/ASPerience/opendas-docs/wiki/OpenERP-...)
 * Installation
+ * Installation mode
+ * Installation procedure for Linux
 * Using OpenDAS
+ * Interface Type
+ * Interface configuration
+ * Features
 * Procedures examples
