@@ -17,10 +17,10 @@ What can you do?
 OpenDAS is a data acquisition system: wherever your process is, if workers have to interact with it, it can be implemented in OpenDAS.
 
 Do you have pickings to do?
-*you have to give logistic workers pickings to be done
-*they have to pick and verify stock
-*they have to indicate when pack is done
-*they have to indicate when pack is controlled
+* you have to give logistic workers pickings to be done
+* they have to pick and verify stock
+* they have to indicate when pack is done
+* they have to indicate when pack is controlled
 *they have to indicate when your shipper is gone with packs 
 
 Do you want people to indicate they're at their workcenter?
