@@ -1,5 +1,4 @@
 
-
 ### What do you have to do? ###
 
 1. Define your business procedures
@@ -8,12 +7,12 @@
 4. Create connectors (in/out) for each software you want OpenDAS to connect to
 5. Run your business in real-time
 
-### The Essentials
+### Essentials
 1. ActiveMQ
 2. PostgreSQL
 3. OpenDAS Server
 4. OpenDAS Client
 5. Eclipse
 
-### The Optional
+### Optional
 1. Talend
