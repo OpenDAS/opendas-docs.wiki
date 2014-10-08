@@ -11,6 +11,12 @@ Talend is an ETL (Extract-Transform-Load) allowing to manage the flow of incomin
 
 * Data sources \:
     * Data sources can be multiple, both in entrance and in exit.
+
+### Other consumers ###
+
+OpenDAS is a universal and generic Data Acquisition System. We have packaged many examples with Talend, but any JMS consumer can be used
+
+
     * Components supplied by Talend allow to connect to a large number of data sources.
      * SAP
      * Sage
