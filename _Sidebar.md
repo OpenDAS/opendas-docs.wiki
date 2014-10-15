@@ -3,7 +3,7 @@
  * [Architecture](https://github.com/ASPerience/opendas-docs/wiki/Architecture)
      * [ActiveMQ](https://github.com/ASPerience/opendas-docs/wiki/ActiveMQ)
      * [Talend or others ...](https://github.com/ASPerience/opendas-docs/wiki/Talend-or-others-...)
-     * [OpenERP ...](https://github.com/ASPerience/opendas-docs/wiki/OpenERP-...)
+     * [Odoo ...](https://github.com/ASPerience/opendas-docs/wiki/Odoo-...)
 * Installation
  * Installation mode
     * [Production](https://github.com/ASPerience/opendas-docs/wiki/Production)
