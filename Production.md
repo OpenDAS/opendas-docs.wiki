@@ -1,14 +1,16 @@
-## Client Station
+## Packages requirements
 
-    https://www.java.com/en/download/linux_manual.jsp // JRE
-    update-alternatives --config java (choose the oracle version) ```
+[Install Java 7 (JRE) ](https://www.java.com/en/download/linux_manual.jsp)
 
-## Server Station
-### Essentials
-
-    https://www.java.com/en/download/linux_manual.jsp // JRE
     update-alternatives --config java (choose the oracle version)
 
-### Optional
+## Client Station
+* OpenDAS Client
 
-    Installation Odoo V8 => Doc projet opendas-addons
+## Server Station
+* OpenDAS Server
+
+Optional :
+* Odoo V8
+
+ 
