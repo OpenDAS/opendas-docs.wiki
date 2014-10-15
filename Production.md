@@ -1,6 +1,6 @@
-**1 . Packages requirements**
+**1 . Java 7 required**
 
-[To install Java 7 (JRE) ](https://www.java.com/en/download/linux_manual.jsp)
+[Click here to install Java 7 (JRE) ](https://www.java.com/en/download/linux_manual.jsp)
 
     update-alternatives --config java (choose the oracle version)
 
