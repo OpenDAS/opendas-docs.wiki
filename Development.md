@@ -1,4 +1,3 @@
-
 ### What do you have to do? ###
 
 1. Define your business procedures
@@ -16,3 +15,4 @@
 
 ### Optional
 1. Talend
+2. Odoo V8
