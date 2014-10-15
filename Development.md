@@ -13,6 +13,6 @@
 4. OpenDAS Client
 5. Eclipse
 
-### Optional
+### Optionals
 1. Talend
 2. Odoo V8
