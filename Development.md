@@ -12,11 +12,15 @@
 
     update-alternatives --config java (choose the oracle version)
 **2. Java 7 (JDK) required**
-
-    sudo add-apt-repository ppa:webupd8team/java
-    sudo apt-get update
-    sudo apt-get install oracle-java7-installer
+    
+    sudo su
+    add-apt-repository ppa:webupd8team/java
+    apt-get update
+    apt-get install oracle-java7-installer
     update-alternatives --config java (choose the oracle version)
+**3. Git**
+
+```apt-get install git```
 ### OpenDAS Development Station
 1. ActiveMQ
 2. PostgreSQL
