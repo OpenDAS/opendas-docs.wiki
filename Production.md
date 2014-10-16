@@ -1,4 +1,4 @@
-### Java 7 (JRE) required
+### Packages installation
 * Java 7 (JRE) required
 [ => install](https://www.java.com/en/download/linux_manual.jsp)
 
