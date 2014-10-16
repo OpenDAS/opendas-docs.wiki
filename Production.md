@@ -3,7 +3,10 @@
 
 ### OpenDAS Server Station
 * OpenDAS Server
-* Optional : Odoo V8
+
+**Optional :** 
+
+* Odoo V8
 
 ### Message Queuing Server
 * ActiveMQ
