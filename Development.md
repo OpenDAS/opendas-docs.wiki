@@ -6,13 +6,14 @@
 4. Create connectors (in/out) for each software you want OpenDAS to connect to
 5. Run your business in real-time
 
-### Essentials
+### OpenDAS Development Station
 1. ActiveMQ
 2. PostgreSQL
 3. OpenDAS Server
 4. OpenDAS Client
 5. Eclipse
 
-### Optionals
+**Optionals :**
+
 1. Talend
 2. Odoo V8
