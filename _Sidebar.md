@@ -11,6 +11,7 @@
  * Installation procedure for Linux
     * [PostgreSQL](https://github.com/ASPerience/opendas-docs/wiki/PostgreSQL)
     * [OpenDAS Server](https://github.com/ASPerience/opendas-server/wiki)
+    * [OpenDAS Client](https://github.com/ASPerience/opendas-client/wiki)
 * Using OpenDAS
  * Interface Type
  * Interface configuration
