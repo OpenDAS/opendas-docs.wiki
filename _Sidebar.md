@@ -9,6 +9,7 @@
     * [Production](https://github.com/ASPerience/opendas-docs/wiki/Production)
     * [Development](https://github.com/ASPerience/opendas-docs/wiki/Development)
  * Installation procedure for Linux
+    * [PostgreSQL](https://github.com/ASPerience/opendas-docs/wiki/PostgreSQL)
 * Using OpenDAS
  * Interface Type
  * Interface configuration
