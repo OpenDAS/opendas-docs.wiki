@@ -3,9 +3,8 @@
 http://activemq.apache.org/download.html
 
 ### Installation
-
-    cd (Download folder)
     mkdir ~/install/
+    cd (Download folder)
     cp apache-activemq-5.5.0-bin.tar.gz ~/install/
     cd ~/install/
     tar -zxvf apache-activemq-5.5.0-bin.tar.gz
