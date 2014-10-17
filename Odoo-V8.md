@@ -25,10 +25,10 @@ Edit the config file :
 ### Databases Creation
 
 You must create two databases : 
-* **configuration database**
+* **Configuration database**
   * module to be installed \:
     * opendas_server
-* **target database**
+* **Target database**
   * module to be installed \:
     * opendas_server_extended_hr
     * opendas_server_extended_mrp
