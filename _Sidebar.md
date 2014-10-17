@@ -13,6 +13,7 @@
     * [OpenDAS Server](https://github.com/ASPerience/opendas-server/wiki)
     * [OpenDAS Client](https://github.com/ASPerience/opendas-client/wiki)
     * [Odoo](https://github.com/ASPerience/opendas-addons/wiki/Odoo-V8)
+    * [Talend](https://github.com/ASPerience/opendas-talend/wiki/Talend)
 * Using OpenDAS
  * Interface Type
  * Interface configuration
