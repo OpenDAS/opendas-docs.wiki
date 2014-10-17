@@ -30,5 +30,5 @@
 
 **Optionals :**
 
-1. Talend
+1. [Talend](https://www.talend.com/download/)
 2. Odoo V8
