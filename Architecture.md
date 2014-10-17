@@ -6,12 +6,12 @@ OpenDAS architecture is based on four components \:
     * datas with static or intern type
     * EAN128 structures
     * consumers definition
-* universal driver transmission protocols 
+    * universal driver transmission protocols 
 * stations
 * message manager
 * consumers 
 
-Indeed, clients are graphical user interfaces based on a MVC architecture communicating with the DAS server thanks to various requests managed with ActiveMQ.
+Indeed, clients are graphical user interfaces based on a MVC architecture communicating with the OpenDAS server thanks to various requests managed with message manager (ActiveMQ).
 
 ![OpenDAS Architecture](http://opendas.org/raw-attachment/wiki/OpendasArchitecture/OpenDAS%20architecture.png)
 
