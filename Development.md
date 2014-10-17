@@ -30,5 +30,5 @@
 
 **Optionals :**
 
-1. <a href="https://github.com/ASPerience/opendas-talend/wiki/Talend" target="_blank">Talend</a>
-2. <a href="https://github.com/ASPerience/opendas-addons/wiki/Odoo-V8" target="_blank">Odoo V8</a>
+1. <a href="https://github.com/ASPerience/opendas-talend/wiki" target="_blank">Talend</a>
+2. <a href="https://github.com/ASPerience/opendas-addons/wiki" target="_blank">Odoo V8</a>
