@@ -6,11 +6,13 @@
 ### Message Queuing Server
 * <a href="https://github.com/ASPerience/opendas-docs/wiki/ActiveMQ" target="_blank">ActiveMQ</a>
 
+### OpenDAS Server Station
+* <a href="https://github.com/ASPerience/opendas-server/wiki" target="_blank">OpenDAS Server</a>
+
 ### OpenDAS Client Station
 * <a href="https://github.com/ASPerience/opendas-client/wiki" target="_blank">OpenDAS Client</a>
 
-### OpenDAS Server Station
-* <a href="https://github.com/ASPerience/opendas-server/wiki" target="_blank">OpenDAS Server</a>
+
 
 **Optional :** 
 
