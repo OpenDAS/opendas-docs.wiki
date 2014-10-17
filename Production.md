@@ -3,6 +3,9 @@
 
  ```update-alternatives --config java (choose the oracle version)```
 
+### Message Queuing Server
+* <a href="https://github.com/ASPerience/opendas-docs/wiki/ActiveMQ" target="_blank">ActiveMQ</a>
+
 ### OpenDAS Client Station
 * <a href="https://github.com/ASPerience/opendas-client/wiki" target="_blank">OpenDAS Client</a>
 
@@ -13,7 +16,5 @@
 
 * <a href="https://github.com/ASPerience/opendas-docs/wiki/Odoo-V8" target="_blank">Odoo V8</a>
 
-### Message Queuing Server
-* <a href="https://github.com/ASPerience/opendas-docs/wiki/ActiveMQ" target="_blank">ActiveMQ</a>
 
  
