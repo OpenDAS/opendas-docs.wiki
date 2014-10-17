@@ -22,7 +22,7 @@ Edit the config file :
 
 <a href="http://localhost:8069/" target="_blank">=> Launch Odoo</a>
 
-### Databases Creation <a href="https://doc.odoo.com/7.0/book/1/1_1_Inst_Config/1_1_Inst_Config_db_create/" target="_blank">=> Help</a>
+### Databases Creation
 
 You must create two databases : 
 * **configuration database**
@@ -35,3 +35,5 @@ You must create two databases :
     * opendas_server_extended_purchase
     * opendas_server_extended_sale
     * opendas_server_extended_stock
+
+<a href="https://doc.odoo.com/7.0/book/1/1_1_Inst_Config/1_1_Inst_Config_db_create/" target="_blank">=> Help</a>
