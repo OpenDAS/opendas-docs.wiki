@@ -13,7 +13,6 @@
     * [ActiveMQ](https://github.com/ASPerience/opendas-docs/wiki/ActiveMQ)
     * [OpenDAS Server](https://github.com/ASPerience/opendas-server/wiki)
     * [OpenDAS Client](https://github.com/ASPerience/opendas-client/wiki)
-    * [Eclipse](https://www.eclipse.org/downloads/)
 * Using OpenDAS
  * Interface Type
  * Interface configuration
