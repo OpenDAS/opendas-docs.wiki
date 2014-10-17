@@ -26,7 +26,7 @@
 2. [PostgreSQL](https://help.ubuntu.com/community/PostgreSQL)
 3. [OpenDAS Server](https://github.com/ASPerience/opendas-server/wiki)
 4. [OpenDAS Client](https://github.com/ASPerience/opendas-client/wiki)
-5. [Eclipse](https://www.eclipse.org/downloads/)
+5. <a href="https://www.eclipse.org/downloads/" target="_blank">Eclipse </a>
 
 **Optionals :**
 
