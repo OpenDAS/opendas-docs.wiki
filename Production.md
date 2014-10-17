@@ -16,7 +16,7 @@
 
 **Optional :** 
 
-* <a href="https://github.com/ASPerience/opendas-docs/wiki/Odoo-V8" target="_blank">Odoo V8</a>
+* <a href="https://github.com/ASPerience/opendas-addons/wiki/Odoo-V8" target="_blank">Odoo V8</a>
 
 
  
