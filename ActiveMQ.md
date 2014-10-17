@@ -15,4 +15,6 @@ http://activemq.apache.org/download.html
 ### Starting up
     bin/activemq or bin/activemq console ( Console displaying)
 
+[=> Launch ActiveMQ Admin Interface](http://localhost:8161/admin/)
+
 
