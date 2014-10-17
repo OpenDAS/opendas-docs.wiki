@@ -16,7 +16,7 @@ Edit the config file :
     db_name = opendas_data,opendas_config // If created else no
     addons_path = ./addons,/home/opendas/workspace/opendas/opendas-addons
 
-### Starting up
+### Starting Up
 
     /opt/openerp/odoo -c /etc/openerp-server.conf
 
