@@ -12,6 +12,7 @@
     * [ActiveMQ](https://github.com/ASPerience/opendas-docs/wiki/ActiveMQ)
     * [OpenDAS Server](https://github.com/ASPerience/opendas-server/wiki)
     * [OpenDAS Client](https://github.com/ASPerience/opendas-client/wiki)
+    * [Odoo](https://github.com/ASPerience/opendas-docs/wiki/Odoo-V8)
 * Using OpenDAS
  * Interface Type
  * Interface configuration
