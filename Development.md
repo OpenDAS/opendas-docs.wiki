@@ -20,7 +20,7 @@
     update-alternatives --config java (choose the oracle version)
 **3. Git**
 
-```apt-get install git```
+```sudo apt-get install git```
 ### OpenDAS Development Station
 1. <a href="https://github.com/ASPerience/opendas-docs/wiki/ActiveMQ" target="_blank">ActiveMQ</a>
 2. <a href="https://help.ubuntu.com/community/PostgreSQL" target="_blank">PostgreSQL</a>
