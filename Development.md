@@ -22,10 +22,10 @@
 
 ```apt-get install git```
 ### OpenDAS Development Station
-1. ActiveMQ
-2. PostgreSQL
-3. OpenDAS Server
-4. OpenDAS Client
+1. [ActiveMQ](https://github.com/ASPerience/opendas-docs/wiki/ActiveMQ)
+2. [PostgreSQL](https://help.ubuntu.com/community/PostgreSQL)
+3. [OpenDAS Server](https://github.com/ASPerience/opendas-server/wiki)
+4. [OpenDAS Client](https://github.com/ASPerience/opendas-client/wiki)
 5. Eclipse
 
 **Optionals :**
