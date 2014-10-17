@@ -1,6 +1,5 @@
 ### Packages installation
-* Java 7 (JRE) required
-[ => install](https://www.java.com/en/download/linux_manual.jsp)
+* Java 7 (JRE) required <a href="https://www.java.com/en/download/linux_manual.jsp" target="_blank">=> install</a>
 
  ```update-alternatives --config java (choose the oracle version)```
 
