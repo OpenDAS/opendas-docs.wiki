@@ -11,7 +11,7 @@ Edit the config file :
     db_port = 5432
     db_user = opendas
     db_password = opendas
-    db_name = opendas_data,opendas_config //If existing else no
+    db_name = opendas_data,opendas_config // If existing else no
     addons_path = ./addons,/home/opendas/workspace/opendas/opendas-addons
 
 ### Starting up
