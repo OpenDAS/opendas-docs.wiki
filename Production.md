@@ -11,7 +11,7 @@
 
 **Optional :** 
 
-* <a href="http://getopenerp.com/install-odoo-v8-ubuntu-github/" target="_blank">Odoo V8</a>
+* <a href="https://github.com/ASPerience/opendas-docs/wiki/Odoo-V8" target="_blank">Odoo V8</a>
 
 ### Message Queuing Server
 * <a href="https://github.com/ASPerience/opendas-docs/wiki/ActiveMQ" target="_blank">ActiveMQ</a>
