@@ -17,3 +17,5 @@ Edit the config file :
 ### Starting up
 
     /opt/openerp/odoo -c /etc/openerp-server.conf
+
+<a href="http://localhost:8069/" target="_blank">=> Launch Odoo</a>
