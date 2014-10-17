@@ -6,10 +6,10 @@ http://activemq.apache.org/download.html
 
     cd (Download folder)
     mkdir ~/install/
-    cp apache-activemq-x.x.x-bin.tar.gz ~/install/
+    cp apache-activemq-5.5.0-bin.tar.gz ~/install/
     cd ~/install/
-    tar -zxvf apache-activemq-x.x.x-bin.tar.gz
-    cd apache-activemq-x.x.x/
+    tar -zxvf apache-activemq-5.5.0-bin.tar.gz
+    cd apache-activemq-5.5.0/
     bin/activemq start conf/activemq.xml
 
 ### Starting up
