@@ -23,12 +23,12 @@
 ```apt-get install git```
 ### OpenDAS Development Station
 1. [ActiveMQ](https://github.com/ASPerience/opendas-docs/wiki/ActiveMQ)
-2. [PostgreSQL](https://help.ubuntu.com/community/PostgreSQL)
+2. <a href="https://help.ubuntu.com/community/PostgreSQL" target="_blank">PostgreSQL</a>
 3. [OpenDAS Server](https://github.com/ASPerience/opendas-server/wiki)
 4. [OpenDAS Client](https://github.com/ASPerience/opendas-client/wiki)
-5. <a href="https://www.eclipse.org/downloads/" target="_blank">Eclipse </a>
+5. <a href="https://www.eclipse.org/downloads/" target="_blank">Eclipse</a>
 
 **Optionals :**
 
-1. [Talend](https://www.talend.com/download/)
+1. <a href="https://www.talend.com/download/" target="_blank">Talend</a>
 2. Odoo V8
