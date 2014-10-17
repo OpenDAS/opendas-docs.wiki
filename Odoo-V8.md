@@ -13,7 +13,7 @@ Edit the config file :
     db_port = 5432
     db_user = opendas
     db_password = opendas
-    db_name = opendas_data,opendas_config // If existing else no
+    db_name = opendas_data,opendas_config // If created else no
     addons_path = ./addons,/home/opendas/workspace/opendas/opendas-addons
 
 ### Starting up
@@ -21,3 +21,17 @@ Edit the config file :
     /opt/openerp/odoo -c /etc/openerp-server.conf
 
 <a href="http://localhost:8069/" target="_blank">=> Launch Odoo</a>
+
+### Databases Creation
+
+You must create two databases : 
+* **configuration database**
+  * module to be installed \:
+    * opendas_server
+* **target database**
+  * module to be installed \:
+    * opendas_server_extended_hr
+    * opendas_server_extended_mrp
+    * opendas_server_extended_purchase
+    * opendas_server_extended_sale
+    * opendas_server_extended_stock
