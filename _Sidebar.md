@@ -12,7 +12,7 @@
     * [PostgreSQL](https://help.ubuntu.com/community/PostgreSQL)
     * [ActiveMQ](https://github.com/ASPerience/opendas-docs/wiki/ActiveMQ)
     * [OpenDAS Server](https://github.com/ASPerience/opendas-server/wiki)
-    * [OpenDAS Client](https://github.com/ASPerience/opendas-client/wiki)
+    * [OpenDAS Client](<a href="https://github.com/ASPerience/opendas-client/wiki" target="_blank")
 * Using OpenDAS
  * Interface Type
  * Interface configuration
