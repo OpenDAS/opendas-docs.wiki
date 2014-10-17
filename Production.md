@@ -4,18 +4,17 @@
 
  ```update-alternatives --config java (choose the oracle version)```
 
-
 ### OpenDAS Client Station
-* OpenDAS Client
+* <a href="https://github.com/ASPerience/opendas-client/wiki" target="_blank">OpenDAS Client</a>
 
 ### OpenDAS Server Station
-* OpenDAS Server
+* <a href="https://github.com/ASPerience/opendas-server/wiki" target="_blank">OpenDAS Server</a>
 
 **Optional :** 
 
-* Odoo V8
+* <a href="http://getopenerp.com/install-odoo-v8-ubuntu-github/" target="_blank">Odoo V8</a>
 
 ### Message Queuing Server
-* ActiveMQ
+* <a href="https://github.com/ASPerience/opendas-docs/wiki/ActiveMQ" target="_blank">ActiveMQ</a>
 
  
