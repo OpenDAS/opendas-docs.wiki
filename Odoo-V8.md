@@ -22,7 +22,7 @@ Edit the config file :
 
 <a href="http://localhost:8069/" target="_blank">=> Launch Odoo</a>
 
-### Databases Creation
+### Databases creation
 
 You must create two databases : 
 * **Configuration database**
