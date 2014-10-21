@@ -1,7 +1,7 @@
 ### Definition
-Choice of the type of procedures to display in the header.
-Mask allows to parametrize procedures displayed in the station.
+Keyword who refers to only once functional configuration and only once graphical configuration
 
+Mask allows to parametrize procedures displayed in the station.
 It allows in addition to parametrize fonts, colors, aspects and buttons gradation of body,
 header and footer, as well as background colors, especially when the same station can be used for several masks. That can be useful when the same physical post is
 used by several teams in the day, the week or the month. example :
