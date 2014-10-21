@@ -19,5 +19,6 @@
 * Using OpenDAS
  * Interface Type
  * Interface configuration
+   * [Mask](https://github.com/ASPerience/opendas-docs/wiki/Mask)
  * Features
 * Procedures examples
