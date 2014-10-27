@@ -1,4 +1,4 @@
-### Definition
+### Definition :
 Keyword who refers to only one functional configuration and only one graphical configuration
 
 Mask allows to parametrize procedures displayed in the station.
