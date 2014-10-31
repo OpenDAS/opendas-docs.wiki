@@ -1,3 +1,5 @@
+In order to use OpenDAS in production, you must install at least these parts:
+
 ### Packages installation
 * Java 7 (JRE) required <a href="https://www.java.com/en/download/linux_manual.jsp" target="_blank">=> install</a>
 
