@@ -7,9 +7,9 @@ OpenDAS architecture is based on four components \:
     * EAN128 structures
     * consumers definition
     * universal driver transmission protocols 
-* stations
+* clients (also named "stations")
 * message manager
-* consumers 
+* consumers (server is also a consumer)
 
 Indeed, clients are graphical user interfaces based on a MVC architecture communicating with the OpenDAS server thanks to various requests managed with message manager (ActiveMQ).
 
