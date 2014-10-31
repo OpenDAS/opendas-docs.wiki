@@ -1,10 +1,4 @@
-### What do you have to do? ###
-
-1. Define your business procedures
-2. Implement procedures on OpenDAS
-3. Test procedures with 'static' and 'internal' data
-4. Create connectors (in/out) for each software you want OpenDAS to connect to
-5. Run your business in real-time
+In order to configure OpenDAS for development or tests, you must install at least these parts:
 
 ### Packages installation
 
@@ -32,3 +26,11 @@
 
 1. <a href="https://github.com/ASPerience/opendas-talend/wiki" target="_blank">Talend</a>
 2. <a href="https://github.com/ASPerience/opendas-addons/wiki" target="_blank">Odoo V8</a>
+
+### What do you have to do? ###
+
+1. Define your business procedures
+2. Implement procedures on OpenDAS
+3. Test procedures with 'static' and 'internal' data
+4. Create connectors (in/out) for each software you want OpenDAS to connect to
+5. Run your business in real-time
