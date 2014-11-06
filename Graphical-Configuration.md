@@ -25,3 +25,44 @@ For use on computer screens, all graphical objects are adaptables :
     
 * Hide type: 
  * Top Panel is hidden
+
+### Customize the element sizes :
+
+**For main window**
+
+    <?xml version="1.0" encoding="UTF-8"?>
+        <panel>
+            <main>
+                <fen>
+                   <global>
+                       <dim>
+                         <x>240</x>
+                         <y>320</y>
+                       </dim>
+                   ...
+**For panel elements**
+
+    // inputs, buttons, fields
+    <inputs>
+      <dim>
+        <x>190</x>
+        <y>40</y>
+      </dim>
+    </inputs>
+
+### Customize rows and columns for the panel
+
+    <top>
+        <model>
+          <nbb>
+            <lines>3</lines>
+            <cols>2</cols>
+          </nbb>
+
+![customize lines and cols example](http://opendas.org/projects/raw-attachment/wiki/OpendasGraphicalConfiguration/opendaslinebuttons2.png)
+
+
+
+
+
+
