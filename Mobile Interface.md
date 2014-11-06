@@ -10,22 +10,6 @@ For use on small screens, all graphical objects are adaptable, all actions are s
         <shortcut>ESC</shortcut>
     </Button>
 
-**4 types of top panel:**
-    
-    <main>
-       <top>
-          <model>
-            <style>
-               <type>normal</type>
-               <type>label</type>
-               <type>minimize</type>
-               <type>hide</type>
-            </style>
-          ...
-          </model>
-        </top>
-    </main>
-
 Change sizes :
 
 **For main window**
