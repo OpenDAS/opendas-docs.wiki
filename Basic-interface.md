@@ -22,19 +22,6 @@ Add Shortcut to button's action:
       <shortcut>ESC</shortcut>
     </Button>
 
-### 4 types of top panel:
-For use on small screens, all graphical objects are adaptable, all actions are shortcutable, and the top panel is minimizable (4 types):
-
-    <main>
-      <top>
-        <model>
-          <style>
-            <type>normal</type>
-            <!--<type>label</type>-->
-            <!--<type>minimize</type>-->
-            <!--<type>hide</type>-->
-          </style>
-
 ### Change sizes :
 
 **For main window :**
