@@ -10,30 +10,6 @@ For use on small screens, all graphical objects are adaptable, all actions are s
         <shortcut>ESC</shortcut>
     </Button>
 
-Change sizes :
-
-**For main window**
-
-    <?xml version="1.0" encoding="UTF-8"?>
-        <panel>
-            <main>
-                <fen>
-                   <global>
-                       <dim>
-                         <x>240</x>
-                         <y>320</y>
-                       </dim>
-                   ...
-**For panel elements**
-
-    // inputs, buttons, fields
-    <inputs>
-      <dim>
-        <x>190</x>
-        <y>40</y>
-      </dim>
-    </inputs>
-
 ### Screenshots :
 
 ![screenshot 1](http://opendas.org/raw-attachment/wiki/OpendasMobileInterface/mobile_start.png)
