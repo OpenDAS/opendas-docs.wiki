@@ -21,5 +21,37 @@
 
 ### Bottom Buttons
 
+    <?xml version="1.0" encoding="UTF-8"?>
+    <buttons>
+      <Button>
+        <designation>VALID</designation>
+        <function>VALID</function>
+      </Button>
+      <Button>
+        <designation>CORRECT</designation>
+        <function>CORRECT</function>
+      </Button>
+      <Button>
+        <designation>CANCEL</designation>
+        <function>CANCEL</function>
+      </Button>
+      <Button>
+        <designation>SWITCH</designation>
+        <function>SWITCH</function>
+      </Button>
+      <Button>
+        <designation>BEFORE</designation>
+        <function>BEFORE</function>
+      </Button>
+      <Button>
+        <designation>AFTER</designation>
+        <function>AFTER</function>
+      </Button>
+
+      <Button>
+       <designation>NONE</designation>
+       <function>NONE</function>
+      </Button>
+  </buttons>
 
 ### Functions
