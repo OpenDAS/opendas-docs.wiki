@@ -21,6 +21,6 @@
     * [Mobile Interface](https://github.com/ASPerience/opendas-docs/wiki/Mobile-Interface)
  * Interface configuration
    * [Mask](https://github.com/ASPerience/opendas-docs/wiki/Mask)
-   * [Graphical Conf](https://github.com/ASPerience/opendas-docs/wiki/Graphical-Configuration)
+   * [Graphical configuration](https://github.com/ASPerience/opendas-docs/wiki/Mask)
  * Features
 * Procedures examples
