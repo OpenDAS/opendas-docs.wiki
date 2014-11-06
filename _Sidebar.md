@@ -17,7 +17,7 @@
     * [PostgreSQL](https://github.com/ASPerience/opendas-docs/wiki/PostgreSQL)
 * Using OpenDAS
  * Interface Type
-    * [Basic Interface](https://github.com/ASPerience/opendas-docs/wiki/Mobile-Interface)
+    * [Basic Interface](https://github.com/ASPerience/opendas-docs/wiki/Basic-Interface)
     * [Mobile Interface](https://github.com/ASPerience/opendas-docs/wiki/Mobile-Interface)
  * Interface configuration
    * [Mask](https://github.com/ASPerience/opendas-docs/wiki/Mask)
