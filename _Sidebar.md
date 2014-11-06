@@ -23,5 +23,4 @@
    * [Mask](https://github.com/ASPerience/opendas-docs/wiki/Mask)
    * [Graphical Configuration](https://github.com/ASPerience/opendas-docs/wiki/Graphical-Configuration)
  * Features
-   * [Material Communication]()
 * Procedures examples
