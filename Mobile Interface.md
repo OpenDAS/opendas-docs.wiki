@@ -1,6 +1,4 @@
-### Configuration
-
-For use on small screens, all graphical objects are adaptable, all actions are shortcutable, and the top panel is minimizable (4 types):
+For use on small screens, all graphical objects are adaptable, all actions are shortcutable, and the 4 types of top panel are available:
 
 **Add Shortcut to button's action:**
 
@@ -10,7 +8,7 @@ For use on small screens, all graphical objects are adaptable, all actions are s
         <shortcut>ESC</shortcut>
     </Button>
 
-### Screenshots :
+**Screenshots :**
 
 ![screenshot 1](http://opendas.org/raw-attachment/wiki/OpendasMobileInterface/mobile_start.png)
 ![screenshot 2](http://opendas.org/raw-attachment/wiki/OpendasMobileInterface/mobile-multi.png)
