@@ -1,6 +1,6 @@
 For use on computer screens, all graphical objects are adaptables :
 
-**4 types of top panel on process:**
+### 4 types of top panel on process:
 
     <top>
         <model>
