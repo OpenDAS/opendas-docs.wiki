@@ -5,9 +5,12 @@ For use on computer screens, all graphical objects are adaptables :
     <top>
         <model>
           <style>
-            <type>normal</type> <!--<type>label</type>--> <!--<type>minimize</type>--><!--<type>hide</type>-->
+            <type>normal</type>
+            <type>label</type>
+            <type>minimize</type>
+            <type>hide</type>
           </style>
-
+        ...
 * Normal type:
 
 ![screenshot label type](http://opendas.org/projects/raw-attachment/wiki/OpendasGraphicalConfiguration/OpendasNormalMode.png)
