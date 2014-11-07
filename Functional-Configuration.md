@@ -68,7 +68,7 @@ Use \</br\> to add a new text line
        </process1>
        ...
 
-* Tags explication
+* Tags Glossary
  * process \: have to correspond to identifiers defined in button_xml
  * data \: data model defined in das_data_model table ( ex: persoin, persoout)
  * instruction \: contains a information visible in the top panel when the process is displayed 
@@ -86,7 +86,7 @@ Use \</br\> to add a new text line
         <ack/> 
     </process2>
 
-* Tags explication
+* Tags Glossary
     * filter \: 
     * loop \: loop allows to define a multiple acquisition of data. If this tag equals 0, the data acquisition number will be unlimited. If it is superior, the number of acquisition will be equal to this value.
         * type "select" : fills a list with toggle (activation/deactivation of choice).
