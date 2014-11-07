@@ -1,6 +1,6 @@
 ### Description
 
-The Task Manager Mode allows to show and edit data in a Task View.
+The Calendar View allows to show and edit data in a Task View.
 
 ### Graphical Overview
 
