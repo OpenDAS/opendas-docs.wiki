@@ -27,4 +27,5 @@
      * [Generics view](https://github.com/ASPerience/opendas-docs/wiki/Generics-View)
      * [Keyboard view](https://github.com/ASPerience/opendas-docs/wiki/Keyboard-View)
      * [Calendar view](https://github.com/ASPerience/opendas-docs/wiki/Calendar-View)
+     * [Material Communication & Support](https://github.com/ASPerience/opendas-docs/wiki/Material-Communication-&-Support)
 * Procedures examples
