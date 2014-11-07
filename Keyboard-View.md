@@ -39,3 +39,5 @@ The messages and buttons of the keyboard are customizable in the field **keyboar
         * \<cancellation\>
         * \<case\>
     * Messages
+        * \<complete\>
+        * \<empty\>
