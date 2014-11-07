@@ -22,5 +22,6 @@
  * Interface configuration
      * [Mask](https://github.com/ASPerience/opendas-docs/wiki/Mask)
      * [Graphical config](https://github.com/ASPerience/opendas-docs/wiki/Graphical-Configuration)
+     * [Functional config](https://github.com/ASPerience/opendas-docs/wiki/Functional-Configuration)
  * Features
 * Procedures examples
