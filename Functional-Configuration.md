@@ -55,3 +55,17 @@
   </buttons>
 
 ### Functions
+
+    <functions>
+      <process> 
+        <data1> 
+          <instruction>Effectuez votre saisie</instruction> 
+        </data1>
+        <ack/> 
+       </process>
+       ...
+
+* Tags
+ * process \: have to correspond to identifiers defined in button_xml
+ * data \: data model defined in das_data_model table
+ * ack \: allows the sending of process info( name, workstation) to network to execute process
