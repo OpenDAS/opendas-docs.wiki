@@ -13,7 +13,7 @@
             </Button>
        </buttons>
 
-* Glossary Tags
+* Tags Glossary 
  * **erase :** bool -> Hides the button if it is unavailable ( false by default)
  * **designation :** text -> Contains a text to display for the current process . ( empty by default)
 Use \</br\> to add a new text line 
