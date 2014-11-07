@@ -34,10 +34,10 @@ The messages and buttons of the keyboard are customizable in the field **keyboar
 * Tags glossary
     * Title
     * Buttons
-        * \<correction\> \: Contains string for the correction button
-        * \<validation\> \: Contains string for the validation button
-        * \<cancellation\> \: Contains string for the cancellation button
-        * \<case\> \: Contains string for the button to change the characters case
+        * \<correction\> \: Label for the correction button
+        * \<validation\> \: Label for the validation button
+        * \<cancellation\> \: Label for the cancellation button
+        * \<case\> \: Label for the button to change the characters case
     * Messages
         * \<complete\>
         * \<empty\>
