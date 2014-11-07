@@ -52,7 +52,7 @@ For use on computer screens, all graphical objects are adaptables :
 
 ### Customize rows and columns for the panel
 
-    <top>
+    <bottom>
         <model>
           <nbb>
             <lines>3</lines>
