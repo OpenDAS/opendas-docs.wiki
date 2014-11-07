@@ -32,7 +32,7 @@ The messages and buttons of the keyboard are customizable in the field **keyboar
     </keyboard>
 
 * Tags glossary
-    * Title
+    * Title : specifies the title of the window
     * Buttons
         * \<correction\> \: Label for the correction button
         * \<validation\> \: Label for the validation button
