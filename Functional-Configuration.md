@@ -91,4 +91,4 @@
         * type "select" : fills a list with toggle (activation/deactivation of choice).
         * type "choice" : fills a accumulated list.
         * type "count" : idem "choice" an tests limited values of quantity. 
-    * clean \:
+    * clean \: drop the value for specify key in the supercontext
