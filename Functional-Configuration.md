@@ -67,5 +67,6 @@
 
 * Tags
  * process \: have to correspond to identifiers defined in button_xml
- * data \: data model defined in das_data_model table ( ex: persoin, persoout) 
+ * data \: data model defined in das_data_model table ( ex: persoin, persoout)
+ * instruction \: contains a information visible in the top panel when the process is displayed 
  * ack \: allows the sending of process info( name, workstation) to network to execute process
