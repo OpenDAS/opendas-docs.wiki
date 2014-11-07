@@ -56,17 +56,39 @@
 
 ### Functions
 
+1)
+
     <functions>
-      <process> 
+      <process1> 
         <data1> 
           <instruction>Effectuez votre saisie</instruction> 
         </data1>
         <ack/> 
-       </process>
+       </process1>
        ...
 
-* Tags
+* Tags explication
  * process \: have to correspond to identifiers defined in button_xml
  * data \: data model defined in das_data_model table ( ex: persoin, persoout)
  * instruction \: contains a information visible in the top panel when the process is displayed 
  * ack \: allows the sending of process info( name, workstation) to network to execute process
+
+2)
+
+    <process2> 
+        <data3> 
+          <filter>data2</filter>
+          <instruction>Sélectionnez les ordres de production concernés</instruction>
+          <loop name="Terminer" type="choice" nb="0">0</loop>
+        </data3> 
+        <clean supercontext="superdata2"/>
+        <ack/> 
+    </process2>
+
+* Tags explication
+    * filter \: 
+    * loop \: loop allows to define a multiple acquisition of data. If this tag equals 0, the data acquisition number will be unlimited. If it is superior, the number of acquisition will be equal to this value.
+        * type "select" : fills a list with toggle (activation/deactivation of choice).
+        * type "choice" : fills a accumulated list.
+        * type "count" : idem "choice" an tests limited values of quantity. 
+    * clean \:
