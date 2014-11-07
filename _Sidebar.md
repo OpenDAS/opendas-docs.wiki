@@ -25,4 +25,5 @@
      * [Functional config](https://github.com/ASPerience/opendas-docs/wiki/Functional-Configuration)
  * Features
      * [Generics view](https://github.com/ASPerience/opendas-docs/wiki/Generics-View)
+     * [Keyboard view](https://github.com/ASPerience/opendas-docs/wiki/Keyboard-View)
 * Procedures examples
