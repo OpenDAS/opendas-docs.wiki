@@ -51,6 +51,7 @@ For use on computer screens, all graphical objects are adaptables :
     </inputs>
 
 ### Customize rows and columns for the panel
+All panels are adaptables
 
     <bottom>
         <model>
