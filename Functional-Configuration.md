@@ -93,3 +93,18 @@ Use \</br\> to add a new text line
         * type "choice" : fills a accumulated list.
         * type "count" : idem "choice" an tests limited values of quantity. 
     * clean \: drop the value for specify key in the supercontext
+
+3)
+
+    <entree disable="(persoout,!=,null)" material="psc" background="1" functionloop="0" priority="1">
+        <persoout supercontext="persoout">
+            <instruction>Sélectionnez la personne concernée</instruction>
+        </persoout>
+        <store model="groups" supercontext="_groups" type="erase"/>
+        <ack/>
+    </entree>
+
+* Tags Glossary
+    * priority: value 1: there is a thrown event on peripheral, the function will run first and foremost.
+    * background: value 1: the background mode is activated.
+    * material: has as a value the code of the material attached to the background function.  
