@@ -1,0 +1,37 @@
+<table>
+<tr><td>Mask</td><td>Functional Config</td><td>DEMO</td></tr>
+<tr><td>pointing</td><td>
+<code>
+<entry disable="(persoout,!=,null)" material="ScannerDC" background="1" priority="10">
+           <persoout>
+            <instruction></instruction>
+           </persoout>
+           <ack/>
+           <store model="groups" supercontext="_groups" type="erase" /> 
+        </entry>      
+        <out disable="(persoout,=,null)" material="ScannerDC" background="1" priority="5">
+             <persoin>
+                   <instruction></instruction>
+             </persoin>
+             <clean supercontext="_groups"/>
+             <ack/>
+        </out>
+</code>
+</td><td></td></tr>
+<tr><td>decoupe</td><td>
+<code>
+<entry disable="(persoout,!=,null)" >		
+    <persoout supercontext="persoout">
+        <instruction>Sélectionnez la personne concernée</instruction>
+    </persoout>
+    <store model="groups" supercontext="_groups" type="erase"/>
+    <ack/>
+</entry>
+<out disable="(persoout,=,null)">
+    <ack/>
+    <clean supercontext="_groups"/>
+    <clean supercontext="persoout"/>
+</out>
+</code>
+</td><td></td></tr>
+</table>
