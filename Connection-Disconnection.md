@@ -1,6 +1,6 @@
 Functionality | Mask | Functional Config | DEMO
 ------------- | ---- | ----------------- | ----
-Connection/Disconnection | production | <connexion disable="(_groups,!=,null)">
+Connection/Disconnection | production | <pre><connexion disable="(_groups,!=,null)">
                                         <persoin supercontext="persoin">
                                         <instruction>Sélectionnez la personne concernée</instruction>
                                         </persoin>
@@ -8,6 +8,5 @@ Connection/Disconnection | production | <connexion disable="(_groups,!=,null)">
                                         </connexion>
                                         <deconnexion disable="(_groups,=,null)">
                                         <clean supercontext="_groups"/>
-                                        </deconnexion>
-</td>
-</table>
+                                        </deconnexion></pre> 
+|
