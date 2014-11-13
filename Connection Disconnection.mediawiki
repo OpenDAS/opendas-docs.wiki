@@ -1,6 +1,6 @@
 <table>
-<tr><td>Functionality</td><td>Mask</td><td>Functional Config</td><td>DEMO</td></tr>
-<tr><td>Connection/Disconnection</td><td>production</td><td>Functional Config</td><td>
+<tr><td>Mask</td><td>Functional Config</td><td>DEMO</td></tr>
+<tr><td>production</td><td>
 <code>
 <connexion disable="(_groups,!=,null)">
 <persoin supercontext="persoin">
@@ -12,5 +12,31 @@
 <clean supercontext="_groups"/>
 </deconnexion>
 </code>
-</td></tr>
+</td><td></td></tr>
+<tr><td>logistic</td><td>
+<code>
+<connexion disable="(_groups,!=,null)">
+<persoin>
+<instruction>Sélectionnez la personne concernée</instruction>
+</persoin>
+<store model="groups" supercontext="_groups" type="erase" />
+</connexion>
+<deconnexion disable="(_groups,=,null)">
+<clean supercontext="_groups"/>
+</deconnexion>
+</code>
+</td><td></td></tr>
+<tr><td>pointing</td><td>
+<code>
+<connexion disable="(_groups,!=,null)">
+    <persoin>
+        <instruction>Sélectionnez la personne concernée</instruction>
+    </persoin>
+    <store model="groups" supercontext="_groups" type="erase" />
+</connexion>
+<deconnexion disable="(_groups,=,null)">
+    <clean supercontext="_groups"/>
+</deconnexion>
+</code>
+</td><td></td></tr>
 </table>
