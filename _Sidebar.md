@@ -29,3 +29,5 @@
      * [Calendar view](https://github.com/ASPerience/opendas-docs/wiki/Calendar-View)
      * [Material Communication & Support](https://github.com/ASPerience/opendas-docs/wiki/Material-Communication-&-Support)
 * Procedures examples
+     * [Local Connection/Disconnection](https://github.com/ASPerience/opendas-docs/wiki/Connection-Disconnection)
+     * [Workcenter Entry/Out](https://github.com/ASPerience/opendas-docs/wiki/Workcenter-Entry-Exit)
