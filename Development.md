@@ -15,6 +15,11 @@ In order to configure OpenDAS for development or tests, you must install at leas
 **3. Git**
 
 ```sudo apt-get install git```
+
+**4. Ant**
+
+```sudo apt-get install ant```
+
 ### OpenDAS Development Station
 1. <a href="https://github.com/ASPerience/opendas-docs/wiki/ActiveMQ" target="_blank">ActiveMQ</a>
 2. <a href="https://help.ubuntu.com/community/PostgreSQL" target="_blank">PostgreSQL</a>
