@@ -4,6 +4,21 @@ The supervision panel allows the display of one or more "supervisor" that update
 
 A historic of the received data can be kept and be show under the form of charts by a click on the related supervisor.
 
+### Configuration
+
+* Functional Configuration
+
+     ```
+     <processname>
+         <datamodel supervision="1">
+             <instruction>Manage your systems</instruction>
+             <supervision name="supervision_1" ></supervision>
+         </datamodel>
+     </processname>
+     ```
+Datamodel must be defined in das_data_model and associated to the acquisition method "Display Supervision"
+
+
 ### Graphical Overview
 
 * Machine organization:
