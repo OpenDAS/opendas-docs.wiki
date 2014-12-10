@@ -19,6 +19,14 @@ A historic of the received data can be kept and be show under the form of charts
 Datamodel is defined in das_data_model and associated to the acquisition method "Display Supervision"
 
 * Supervision Template
+
+* The elements of supervision panel are customizable in the field mapping of the table das_template_supervision.
+ * **name** : Supervision name
+ * **image** : A image can be used as background
+ * **height_case** : Height scale
+ * **width_case** : Width scale
+ * **mapping** : This field appears under the following shape:
+
     ```
     <case>  
         <sup>
