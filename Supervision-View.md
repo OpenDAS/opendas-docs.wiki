@@ -20,12 +20,12 @@ Datamodel is defined in das_data_model and associated to the acquisition method 
 
 * Supervision Template
 
-* Supervision panel is customizable in the field mapping of the table das_template_supervision.
- * **name** : Supervision name
- * **image** : A image can be used as background
- * **height_case** : Height scale
- * **width_case** : Width scale
- * **mapping** : This field appears under the following shape:
+ * Supervision panel is customizable in the field mapping of the table _das_template_supervision_.
+     * **name** : Supervision name
+     * **image** : A image can be used as background
+     * **height_case** : Height scale
+     * **width_case** : Width scale
+     * **mapping** : This field appears under the following shape:
 
     ```
     <case>  
