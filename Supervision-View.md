@@ -27,8 +27,8 @@ Datamodel is defined in das_data_model and associated to the acquisition method 
      * width_case : Width scale
      * mapping : This field appears under the following shape:
 
-```   
-<case>  
+    ```   
+    <case>  
         <sup>
             <!-- Define the source of the supervisor to a specific material -->
             <code>1</code>
@@ -89,8 +89,8 @@ Datamodel is defined in das_data_model and associated to the acquisition method 
              <!-- Define the range of historic size -->
              <nbsaveddata>50</nbsaveddata>       
         </sup>
-</case>
-```
+    </case>
+    ```
 
 
 ### Graphical Overview
