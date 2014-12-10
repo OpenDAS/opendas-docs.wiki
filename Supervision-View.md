@@ -20,7 +20,7 @@ Datamodel is defined in das_data_model and associated to the acquisition method 
 
 * **Supervision Template**
 
- * Supervision panel is customizable in the field mapping of the table _das_template_supervision_.
+ * Supervision panel is customizable in the table _das_template_supervision_.
      *        name : Supervision name
      *       image : A image can be used as background
      * height_case : Height scale
