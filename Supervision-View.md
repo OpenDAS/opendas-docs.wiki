@@ -89,9 +89,9 @@ Datamodel is defined in das_data_model and associated to the acquisition method 
 
 * Machine organization:
 
-![screenshot Machine Organization](http://opendas.org/projects/raw-attachment/wiki/OpendasDescriptionSupervision/2011_10_27_supervision_panel.png)
+![screenshot Machine Organization](http://old.opendas.org/projects/raw-attachment/wiki/OpendasDescriptionSupervision/2011_10_27_supervision_panel.png)
 
 * Discrete or Continuous Charts :
 
-![screenshot Machine Organization](http://opendas.org/projects/raw-attachment/wiki/OpendasGui/GraphNewLinear.png)
+![screenshot Machine Organization](http://old.opendas.org/projects/raw-attachment/wiki/OpendasGui/GraphNewLinear.png)
 
