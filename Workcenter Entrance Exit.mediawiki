@@ -34,4 +34,30 @@
 </out>
 </code>
 </td><td></td></tr>
+<tr><td>production</td><td>
+<code>
+<workcenter_entrance>
+                <workout>
+                        <!--<filter>typePoste</filter>-->
+	                <instruction>Select the employee</instruction>
+                        <!--<loop endName="Finish" type="choice">0</loop>-->
+                </workout>
+                <job>
+	                <instruction>Select the workcenter</instruction>
+                </job>
+                <ack/>         
+</workcenter_entrance>
+<workcenter_exit>
+               <workin>
+	               <!--<filter>typePoste</filter>-->
+	               <instruction>Select the job</instruction>
+                       <!--<loop endName="Finish" type="choice">0</loop>-->
+	       </workin>
+               <job>
+	                <instruction>Select the workcenter</instruction>
+                </job>
+                <ack/>
+</workcenter_exit>
+</code>
+</td><td></td></tr>
 </table>
