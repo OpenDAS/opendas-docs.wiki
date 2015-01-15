@@ -1,6 +1,6 @@
 Data models allows to create data models what you want (ex : Employee, workcenter, ...)
 
-## Properties of a data model:
+## Properties of the model:
 
 <table>
      <tr>
