@@ -1,4 +1,4 @@
-Data models allows to create data models what you want (ex : Employee, workcenter, ...)
+Data models allows to create data models that you want (ex : Employee, workcenter, ...) to get from external source
 
 ## Properties of the model:
 
