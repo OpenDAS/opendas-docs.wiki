@@ -23,7 +23,7 @@ Data models allows to create data models that you want (ex : Employee, workcente
            Type of data source
        </td>
        <td>
-          Static: data is read one time for client and stored in memory <br/>Dynamic: data is read each time it is used
+          Static: data is read one time for client and stored in memory for current session<br/>Dynamic: data is read each time it is used
        </td>
     </tr>
     <tr>
