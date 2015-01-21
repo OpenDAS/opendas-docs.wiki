@@ -34,3 +34,4 @@
      * [Connection/Disconnection](https://github.com/ASPerience/opendas-docs/wiki/Connection-Disconnection)
      * [Workcenter Entrance/Out](https://github.com/ASPerience/opendas-docs/wiki/Workcenter-Entrance-Exit)
      * [Workcenter Change](https://github.com/ASPerience/opendas-docs/wiki/Workcenter-Change)
+     * [Report printing](https://github.com/ASPerience/opendas-docs/wiki/Report-Printing)
