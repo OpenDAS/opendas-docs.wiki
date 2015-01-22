@@ -1,6 +1,6 @@
 <table>
 <tr><td>Mask</td><td>Functional Config</td><td>DEMO</td></tr>
-<tr><td>picking out</td><td>
+<tr><td>picking_out</td><td>
 <code>
     <production_pdf>
         <production>
