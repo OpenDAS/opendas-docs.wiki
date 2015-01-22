@@ -30,8 +30,8 @@
 <tr>
     <td>Magento</td>
     <td>http://opendas-magento</td>
-    <td>opendas_data</td>
-    <td>opendas</td>
-    <td>opendas</td>
+    <td></td>
+    <td></td>
+    <td></td>
 </tr>
 </table>
