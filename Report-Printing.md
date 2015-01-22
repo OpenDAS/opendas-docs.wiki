@@ -15,19 +15,6 @@
 </td><td></td></tr>
 <tr><td>logistic</td><td>
 <code>
-    <signing_workcenter_change>
-        <perso>
-            <instruction>Select the employee</instruction>
-        </perso>
-        <job
-            <instruction>Select the job</instruction>
-        </job>
-        <ack/>
-    </signing_workcenter_change>
-</code>
-</td><td><a href="https://www.youtube.com/watch?v=7Vd3YD6Nunc">Here</a></td></tr>
-<tr><td>logistic</td><td>
-<code>
     <delivery_order_printout functionloop="0">          
         <odoo_do>
             <instruction>Select a delivery order</instruction>
