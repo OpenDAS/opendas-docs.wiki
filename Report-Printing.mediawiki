@@ -12,7 +12,7 @@
         <report name="report_mrporder" type="file" material="none" save="0" show="1" print="0"/>
     </production_pdf>
 </code>
-</td><td></td></tr>
+</td><td><a href='https://www.youtube.com/watch?v=3h8w297q7rw'>DEMO</a></td></tr>
 <tr><td>logistic</td><td>
 <code>
     <delivery_order_printout functionloop="0">          
@@ -25,5 +25,5 @@
         <report name="report_picking" type="file" material="none" save="0" show="1" print="0"/>
     </delivery_order_printout>
 </code>
-</td><td></td></tr>
+</td><td><a href='https://www.youtube.com/watch?v=3h8w297q7rw'></a></td></tr>
 </table>
