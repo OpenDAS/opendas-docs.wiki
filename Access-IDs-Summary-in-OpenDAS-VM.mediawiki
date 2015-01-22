@@ -1,0 +1,37 @@
+<table>
+<tr>
+    <th>App</th>
+    <th>Url</th>
+    <th>Database</th>
+    <th>User</th>
+    <th>Password</th>
+</tr>
+<tr>
+    <td><b>JNLP</b></td>
+    <td>http://opendas-jnlp</td>
+    <td></td>
+    <td></td>
+    <td></td>
+</tr>
+<tr>
+    <td><b>OpenDAS Config</b></td>
+    <td>http://opendas-config:8069</td>
+    <td>opendas_config</td>
+    <td>admin</td>
+    <td>opendas</td>
+</tr>
+<tr>
+    <td><b>OpenDAS Data</b></td>
+    <td>http://opendas-data:8069</td>
+    <td>opendas_data</td>
+    <td>admin</td>
+    <td>opendas</td>
+</tr>
+<tr>
+    <td>Magento</td>
+    <td>http://opendas-magento</td>
+    <td>opendas_data</td>
+    <td>opendas</td>
+    <td>opendas</td>
+</tr>
+</table>
