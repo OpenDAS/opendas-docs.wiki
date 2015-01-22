@@ -7,21 +7,21 @@
     <th>Password</th>
 </tr>
 <tr>
-    <td><b>JNLP</b></td>
+    <td>JNLP</td>
     <td>http://opendas-jnlp</td>
     <td></td>
     <td></td>
     <td></td>
 </tr>
 <tr>
-    <td><b>OpenDAS Config</b></td>
+    <td>OpenDAS Config</td>
     <td>http://opendas-config:8069</td>
     <td>opendas_config</td>
     <td>admin</td>
     <td>opendas</td>
 </tr>
 <tr>
-    <td><b>OpenDAS Data</b></td>
+    <td>OpenDAS Data</td>
     <td>http://opendas-data:8069</td>
     <td>opendas_data</td>
     <td>admin</td>
