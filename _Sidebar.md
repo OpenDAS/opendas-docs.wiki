@@ -15,7 +15,7 @@
      * [Odoo](https://github.com/ASPerience/opendas-addons/wiki)
      * [Talend](https://github.com/ASPerience/opendas-talend/wiki)
      * [PostgreSQL](https://github.com/ASPerience/opendas-docs/wiki/PostgreSQL)
-     * [Access IDs SUmmary in OpenDAS VM](https://github.com/OpenDAS/opendas-docs/wiki/Access-IDs-Summary-in-OpenDAS-VM)
+     * [Access IDs in OpenDAS VM](https://github.com/OpenDAS/opendas-docs/wiki/Access-IDs-Summary-in-OpenDAS-VM)
 * Using OpenDAS
  * Interface Type
      * [Basic Interface](https://github.com/ASPerience/opendas-docs/wiki/Basic-Interface)
