@@ -13,7 +13,7 @@ OpenDAS architecture is based on four components \:
 
 Indeed, clients are graphical user interfaces based on a MVC architecture communicating with the OpenDAS server thanks to various requests managed with message manager (ActiveMQ).
 
-![OpenDAS Architecture](http://opendas.org/raw-attachment/wiki/OpendasArchitecture/OpenDAS%20architecture.png)
+![OpenDAS Architecture](http://www.opendas.org/wp-content/uploads/photo-gallery/OpenDAS%20architecture.png?date=2015-01-15%2009:53:45)
 
 
 
