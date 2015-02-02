@@ -75,7 +75,9 @@ Datamodel is defined in das_data_model and associated to the acquisition method 
     <!-- Defaut discrete, no line, 3 minutes of range -->
     <!-- Define the type of the historic graph discrete/continuous/liste-->
     <graphtype>discrete</graphtype>
-                
+      
+    <!-- Value type on the graph Temperature, Pressure, ... -->
+    <valuetype>temp</valuetype>          
     <!-- Define if the line between to input is paint -->
     <graphline>0</graphline>
                 
