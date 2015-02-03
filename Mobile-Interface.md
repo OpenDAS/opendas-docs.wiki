@@ -10,17 +10,17 @@ For use on small screens, all graphical objects are adaptable, all actions are s
 
 **Screenshots :**
 
-![screenshot 1](http://opendas.org/raw-attachment/wiki/OpendasMobileInterface/mobile_start.png)
+![screenshot 1](http://www.opendas.org/wp-content/uploads/photo-gallery/mobile_start.png?date=2015-02-15%2013:04:10)
 ![screenshot 2](http://opendas.org/raw-attachment/wiki/OpendasMobileInterface/mobile-multi.png)
 ![screenshot 3](http://opendas.org/raw-attachment/wiki/OpendasMobileInterface/mobile-scan.png)
 
 * DEMO Picking
 
-![screenshot1 DEMO Picking](http://opendas.org/raw-attachment/wiki/OpendasMobileInterface/demo_picking_001.png)
-![screenshot2 DEMO Picking](http://opendas.org/raw-attachment/wiki/OpendasMobileInterface/demo_picking_002.png)
+![screenshot1 DEMO Picking](http://www.opendas.org/wp-content/uploads/photo-gallery/demo_picking_001.png?date=2015-02-15%2013:06:54)
+![screenshot2 DEMO Picking](http://www.opendas.org/wp-content/uploads/photo-gallery/demo_picking_002.png?date=2015-02-15%2013:07:36)
 ![screenshot3 DEMO Picking](http://opendas.org/raw-attachment/wiki/OpendasMobileInterface/demo_picking_003.png)
-![screenshot4 DEMO Picking](http://opendas.org/raw-attachment/wiki/OpendasMobileInterface/demo_picking_004.png)
-![screenshot5 DEMO Picking](http://opendas.org/raw-attachment/wiki/OpendasMobileInterface/demo_picking_005.png)
+![screenshot4 DEMO Picking](http://www.opendas.org/wp-content/uploads/photo-gallery/demo_picking_004.png?date=2015-02-15%2013:08:09)
+![screenshot5 DEMO Picking](http://www.opendas.org/wp-content/uploads/photo-gallery/demo_picking_005.png?date=2015-02-15%2013:08:27)
 
 * DEMO Purchase
 
