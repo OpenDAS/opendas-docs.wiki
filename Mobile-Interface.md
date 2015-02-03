@@ -10,7 +10,7 @@ For use on small screens, all graphical objects are adaptable, all actions are s
 
 **Screenshots :**
 
-![screenshot 1]()
+![screenshot 1](http://opendas.org/)
 ![screenshot 2](http://opendas.org/raw-attachment/wiki/OpendasMobileInterface/mobile-multi.png)
 ![screenshot 3](http://opendas.org/raw-attachment/wiki/OpendasMobileInterface/mobile-scan.png)
 
