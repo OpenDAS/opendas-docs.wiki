@@ -6,7 +6,7 @@ A virtual keyboard interface with reading on peripherals integration.
 
 Virtual Keyboard and peripheral listening:
 
-![screenshot Keyboard View](http://opendas.org/projects/raw-attachment/wiki/OpendasDescriptionKeyboardView/keyboardmaterialnew.png)
+![screenshot Keyboard View](http://www.opendas.org/wp-content/uploads/photo-gallery/parcel_track_keyboardview.png?date=2015-02-15%2013:21:32)
 
 ### Configuration
 
