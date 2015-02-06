@@ -26,7 +26,7 @@ For use on small screens, all graphical objects are adaptable, all actions are s
 
 * DEMO Purchase
 
-![screenshot1 DEMO Purchase](http://opendas.org/raw-attachment/wiki/OpendasMobileInterface/demo_purchase_001.png)
+![screenshot1 DEMO Purchase](http://www.opendas.org/wp-content/uploads/photo-gallery/demo_purchase001.png?date=2015-02-15%2010:52:46)
 ![screenshot1 DEMO Purchase](http://opendas.org/raw-attachment/wiki/OpendasMobileInterface/demo_purchase_002.png)
 ![screenshot1 DEMO Purchase](http://opendas.org/raw-attachment/wiki/OpendasMobileInterface/demo_purchase_003.png)
 ![screenshot1 DEMO Purchase](http://opendas.org/raw-attachment/wiki/OpendasMobileInterface/demo_purchase_004.png)
