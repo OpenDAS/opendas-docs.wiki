@@ -26,6 +26,5 @@
             compilable code to execute operation(s) on received datas
             first, calculed values must be added in mapMaterial on reception
 
-###Chart
-
+![material communication and support](http://www.opendas.org/wp-content/uploads/photo-gallery/Material%20Communication%20Examples%20-%20V2%20(1).png?date=2015-02-15%2011:27:39)
 
