@@ -53,11 +53,11 @@ Add Shortcut to button's action:
 
 **Selection of screen : List of generics**
 
-![Generics List](http://opendas.org/projects/raw-attachment/wiki/OpendasGui/gui.png)
+![Generics List](http://www.opendas.org/wp-content/uploads/photo-gallery/generic%20view%20(1).png?date=2015-02-15%2013:25:17)
 
 Selection screen with parent \:
 
-![Generics List with parent](http://opendas.org/projects/raw-attachment/wiki/OpendasGui/ps.png)
+![Generics List with parent](http://www.opendas.org/wp-content/uploads/photo-gallery/genericlistwithparent.png?date=2015-02-15%2013:24:48)
 
 
 
