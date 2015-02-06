@@ -11,7 +11,7 @@ For use on small screens, all graphical objects are adaptable, all actions are s
 **Screenshots :**
 
 ![screenshot 1](http://opendas.org/)
-![screenshot 2](http://opendas.org/raw-attachment/wiki/OpendasMobileInterface/mobile-multi.png)
+![screenshot 2](http://www.opendas.org/wp-content/uploads/photo-gallery/opendas-scanner-openerp-delivery%20%20(1).png?date=2015-02-15%2010:07:58)
 ![screenshot 3](http://www.opendas.org/wp-content/uploads/photo-gallery/scanner_keyboardview.png?date=2015-02-15%2010:03:57)
 
 * DEMO Picking
