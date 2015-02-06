@@ -12,7 +12,7 @@ For use on small screens, all graphical objects are adaptable, all actions are s
 
 ![screenshot 1](http://opendas.org/)
 ![screenshot 2](http://opendas.org/raw-attachment/wiki/OpendasMobileInterface/mobile-multi.png)
-![screenshot 3](http://opendas.org/raw-attachment/wiki/OpendasMobileInterface/mobile-scan.png)
+![screenshot 3](http://www.opendas.org/wp-content/uploads/photo-gallery/scanner_keyboardview.png?date=2015-02-15%2010:03:57)
 
 * DEMO Picking
 
