@@ -20,7 +20,6 @@ For use on small screens, all graphical objects are adaptable, all actions are s
 ![screenshot3 DEMO Picking](http://www.opendas.org/wp-content/uploads/photo-gallery/demo_picking_003.png?date=2015-02-15%2010:44:20)
 ![screenshot4 DEMO Picking](http://www.opendas.org/wp-content/uploads/photo-gallery/demo_picking_004.png?date=2015-02-15%2013:08:09)
 ![screenshot5 DEMO Picking](http://www.opendas.org/wp-content/uploads/photo-gallery/demo_picking_005.png?date=2015-02-15%2013:08:27)
-
 ![screenshot6 DEMO Picking](http://www.opendas.org/wp-content/uploads/photo-gallery/demo_picking_007.png?date=2015-02-15%2010:46:36)
 
 
