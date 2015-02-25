@@ -1,4 +1,4 @@
-### What is OpenDAS useful ? ###
+### What is OpenDAS ? ###
 
 OpenDAS is a **universal data acquisition system** developed in the spirit of compliance with existing norms.
 It allows mobility thanks to the minimization of processing on the client, without any database on client side. The connector methods do the business tasks.
