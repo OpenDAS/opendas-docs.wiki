@@ -24,6 +24,7 @@ For use on computer screens, all graphical objects are adaptables :
 ![screenshot minimize type](http://www.opendas.org/wp-content/uploads/photo-gallery/final_logistic_minimize_view.png?date=2015-03-15%2014:06:35)
     
 * Hide type: 
+
 ![screenshot hide type](http://www.opendas.org/wp-content/uploads/photo-gallery/final_logistic_hide_view.png?date=2015-03-15%2014:07:13)
 
  * Top Panel is hidden
