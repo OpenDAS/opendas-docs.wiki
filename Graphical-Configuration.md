@@ -13,17 +13,19 @@ For use on computer screens, all graphical objects are adaptables :
         ...
 * Normal type:
 
-![screenshot label type](http://opendas.org/projects/raw-attachment/wiki/OpendasGraphicalConfiguration/OpendasNormalMode.png)
+![screenshot normal type](http://www.opendas.org/wp-content/uploads/photo-gallery/final_logistic_normal_view.png?date=2015-03-15%2014:06:03)
 
 * Label type:
 
-![screenshot label type](http://opendas.org/projects/raw-attachment/wiki/OpendasGraphicalConfiguration/opendastypelabel.2.png)
+![screenshot label type](http://www.opendas.org/wp-content/uploads/photo-gallery/final_logistic_label_view.png?date=2015-03-15%2014:06:53)
 
 * Minimize type:
 
-![screenshot label type](http://opendas.org/projects/raw-attachment/wiki/OpendasGraphicalConfiguration/opendastypeminimize%20.png)
+![screenshot minimize type](http://www.opendas.org/wp-content/uploads/photo-gallery/final_logistic_minimize_view.png?date=2015-03-15%2014:06:35)
     
 * Hide type: 
+![screenshot hide type](http://www.opendas.org/wp-content/uploads/photo-gallery/final_logistic_hide_view.png?date=2015-03-15%2014:07:13)
+
  * Top Panel is hidden
 
 ### Customize the element sizes :
