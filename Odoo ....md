@@ -1,4 +1,0 @@
-### Define your configuration with Odoo
-
-In order to not reinvent the wheel for configuring the OpenDAS datas, some Odoo modules were developped. Then, you must install an OpenERP or Odoo server and use the OpenERP or Odoo client to define datas.
-You can install module on an existing database or create a new one. In the virtual machine delivered with the project, we use 2 databases: opendas-config and opendas-data. opendas-config is the only one needed to configure OpenDAS clients. opendas-data contains datas for the examples of using OpenDAS with Odoo as back-end. But if you use other ERPs, e-commerce systems or custom softwares, you don't need opendas-data
