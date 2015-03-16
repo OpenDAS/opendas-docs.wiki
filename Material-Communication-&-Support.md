@@ -9,7 +9,7 @@
 
 * Throw events on peripheral
     * This feature allows associating a material or peripheral to a sequence. 
-    * Two types of config material
+    * Two types of material config
         * Simple ( only on reception, not have transmit protocol)
             * Cumulative : group of received datas is handled
             ex : (s,t,r,i,n,g) = string , string is handled
@@ -23,7 +23,7 @@
                     specific syntax
                     compilable code 
             * Calcul
-            compilable code to execute operation(s) on received datas
+            compilable code to execute operation(s) on received data
             first, calculed values must be added in mapMaterial on reception
 
 ![material communication and support](http://www.opendas.org/wp-content/uploads/photo-gallery/Material%20Communication%20Examples%20-%20V2.png?date=2015-03-15%2014:15:55)
