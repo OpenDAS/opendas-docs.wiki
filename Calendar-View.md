@@ -6,7 +6,7 @@ The Calendar View allows to show and edit data in a Task View.
 
 Task Overview \:
 
-![screenshot Calendar Overview](http://old.opendas.org/projects/raw-attachment/wiki/OpendasGui/calendarNew.png)
+![screenshot Calendar Overview](http://www.opendas.org/wp-content/uploads/photo-gallery/Calendar%20view.png?date=2015-03-15%2009:22:33)
 
 Task Editor \:
 
