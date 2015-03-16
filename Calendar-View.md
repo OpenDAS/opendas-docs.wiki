@@ -10,7 +10,7 @@ Task Overview \:
 
 Task Editor \:
 
-![screenshot Calendar Editor](http://opendas.org/projects/raw-attachment/wiki/OpendasGui/calendarNewEditor.png)
+![screenshot Calendar Editor](http://www.opendas.org/wp-content/uploads/photo-gallery/calendar%20view%20editor.png?date=2015-03-15%2009:39:12)
 
 ### Configuration
 
