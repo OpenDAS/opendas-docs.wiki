@@ -3,7 +3,7 @@
 OpenDAS architecture is based on four components \:
 * server which allows configuration of \:
     * stations
-    * datas with static or intern type
+    * data with static or intern type
     * EAN128 structures
     * consumers definition
     * universal driver transmission protocols 
