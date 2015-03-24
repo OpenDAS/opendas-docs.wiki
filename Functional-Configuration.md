@@ -105,6 +105,7 @@ Use \</br\> to add a new text line
     </entree>
 
 * Tags Glossary
+    * functionloop : specifies if the function is in loop mode or not. 1 to activate the loop mode and 0 to deactivate the loop mode
     * priority: value 1: there is a thrown event on peripheral, the function will run first and foremost.
     * background: value 1: the background mode is activated.
     * material: has as a value the code of the material attached to the background function.  
