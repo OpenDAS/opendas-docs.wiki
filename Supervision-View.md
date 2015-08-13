@@ -33,13 +33,14 @@ Datamodel is defined in das_data_model and associated to the acquisition method 
     <!-- Define the source of the supervisor to a specific material -->
     <code>1</code>
     <material>ScannerDC</material>   
-    <!-- Define the source of the supervisor to a specific material -->
+
+    <!-- Define the name of activemq listentopic -->
     <listentopic>supervision_1</listentopic>
                 
-    <!-- Define the name of activemq's queue where the values from the material are send -->
+    <!-- Define the name of activemq queue where the values from the material are sent -->
     <!-- <sendtopic>topic_name</sendtopic> -->
 
-    <!-- Define location of the component relative to the grid. A n.n value can be use (ex : 1.5) -->
+    <!-- Define location of the component on the grid. A n.n value can be use (ex : 1.5) -->
     <positionX>48</positionX>
     <positionY>202</positionY>
                 
